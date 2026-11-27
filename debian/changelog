@@ -1,0 +1,19 @@
+huggingface-hub (2.5.0-1) UNRELEASED; urgency=low
+
+  * New upstream release.
+  * Depend on python3-httpx2 instead of python3-httpx (upstream switched
+    to httpx2>=2.0.0,<3 in 2.x).
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Sat, 28 Nov 2026 00:06:56 +0100
+
+huggingface-hub (1.30.0-1) UNRELEASED; urgency=low
+
+  * New upstream release.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Sat, 05 Sep 2026 15:00:39 +0200
+
+huggingface-hub (1.22.0-1) UNRELEASED; urgency=low
+
+  * Initial Debian packaging.
+
+ -- Vítězslav Dvořák <info@vitexsoftware.cz>  Wed, 08 Jul 2026 19:16:22 +0200
